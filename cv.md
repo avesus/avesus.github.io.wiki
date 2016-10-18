@@ -22,7 +22,7 @@ Solid State Pros (remote)
 MCN Telecom
 
 ## May 2013 - Jun 2014
-Gamma Federal State company
+Gamma Federal State company, Ministry of Trade branch
 
 ## March 2013
 ALGA Forklift Salesman
