@@ -132,6 +132,7 @@ Ekran ("Screen") Federal State company, founded since USSR
 ## 2000
 * Visual C++, DirectX, COM, Windows Apps
 * Reading books on Game Development, Extreme Programming, Shareware Development, Psychology, Esoterics, Philosophy
+* Started Rolled Greenhouse Film Direct Sales and Delivery
 
 ## 2001
 * C++ for a Dean's Office Diploma Forms creating, saving and printing app (Windows GDI)
