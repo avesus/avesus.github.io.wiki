@@ -41,8 +41,8 @@
 * G Basic 3.1 on Subor SB225-B (Family BASIC like)
 
 ## 1996
-* Rovesnik TV Show Presenter, Camera Operator, Editor
-* G-Basic for arcade games and useful programs
+* Started New Rovesnik TV Show as Presenter, Camera Operator, Editor
+* G-Basic for Arcade Games and useful programs
 
 ## 1997
 * Turbo Basic on Pentium 166 MMX
@@ -56,10 +56,36 @@
 
 ## 1999
 * Turbo C++
+* Started Dating
+* Studied Electronics Engineering
 
 ## 2000
 * Visual C++, DirectX, COM, Windows Apps
 * Reading books on Game Development, Extreme Programming, Shareware Development, Psychology, Esoterics, Philosophy
 
+## 2001
+* C++ for a Dean's Office Diploma Forms creating, saving and printing app (Windows GDI)
+
+# 2002 C++ for an AutoCAD loader and parser, LPT interface with a PC Boards Films Cutter
+# 2003 C++, DirectX for a game prototype
+* Research in Writing Computer Games: Admiral, Liticium
+
+2004 - 2006 : C++ for an multichannel audio recording program, a Rock Band management
+
 ## 2005 [Glubinka Journalist Contest](https://vk.com/album-2904585_133025188) * Page-Proofs, Writing and Publishing
 
+
+# 2007 : C++ for skills improvement
+# 2008 : C++, Boost, MFC, MySQL, DCOM, HTTP, XML for a company's client-server prototype
+# 2009 : C++, Python, SVN for integration/automation/build scripts
+# 2010 : C++, WTL, Boost for Yandex.Bar IE plugin
+# 2011 : C++, MS SQL, Active Directory, Python, Qt for three different projects
+# 2012 : C++, Qt, Python, Windows Installer for Advanced IP Scanner and Radmin
+# 2013 : C++, RPC, COM, JSON, HTTP, C#, Python for Windows Printing Spooler Service monitor
+# 2014 : C++, Objective-C and Java on Android, iOS - Audio/Video capture and compression, networking
+# 2014 : C++, PostgreSQL, Python on Linux for a VoIP Billing Application support
+# 2015 : JavaScript in browsers and in Node.js for a VoIP Monitoring Solution
+# 2015 : HTML5/CSS3 for WebApp layout
+# 2015 : PostgreSQL, PLpgSQL for a VoIP Calls Records Reporting Solution
+# 2015 : Python for an Automated Integration Testing Infrastructure
+# 2016 : JavaScript, PHP, C++ for a lot of projects
