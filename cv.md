@@ -69,7 +69,33 @@ Timashevo Sugar Plant
 ## Sep 2002 - May 2003
 Ekran ("Screen") Federal State company, founded since USSR
 
+# Personal Traits
+* Leadership
+* Organizing Abilities
+* Sociability
+* Artistry
+* Optimism
+* Active
+* Analytic Abilities
+* Creativity
+
+# Programming
+Basic, Delphi, Pascal, HTML, CSS, Java, Visual С++ 6.0, Win32 API, DirectX 7, Windows Sockets, Assembler IA32, MMX, Windows Multimedia, PHP
+
+# Helpdesk
+* LAN installation and setup, shared internet connection etc.
+* Advanced Linux User
+* Advanced Windows User
+* Advanced OS X User
+
+# Software
+* Office, Macromedia Dreamweaver, Flash, Adobe Photoshop, Premiere и PageMaker, 3D Studio Max, Bryce 3D, Cakewalk Home Studio, Sony Vegas, Sound Forge, Maple, Microcaps, AutoCAD, etc.
+
 # Skills
+* Circuit Design, PC Board Making, Soldering, Creating Electronic Devices
+* Art Design, Composition, UI Design, Banners Design
+* Sales and Clients Communication
+* Psychology Basics
 
 # Timeline
 
