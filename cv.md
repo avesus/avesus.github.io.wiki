@@ -1,4 +1,4 @@
-# Applicable titles
+# Title
 * Software Program Manager
 * Enterprise Architecture
 * Solution Architecture
@@ -12,6 +12,64 @@
 * Software Engineering Researcher
 * Lead Programmer
 * Software Developer
+
+# Formal Working Experience
+
+## Feb 2016 - present
+Solid State Pros (remote)
+
+## Jul 2014 - May 2016
+MCN Telecom
+
+## May 2013 - Jun 2014
+Gamma Federal State company
+
+## March 2013
+ALGA Forklift Salesman
+
+## Feb 2011 - Feb 2013
+Famatech
+
+## Feb 2011
+Acronis / Parallels
+
+## May 2010 - Dec 2010
+Yandex
+
+## Nov 2008 - May 2010
+Famatech
+
+# Sep 2008 - Oct 2008
+Alpari
+
+## Oct 2007 - Aug 2008
+Fire Safety Consulting Agency
+
+## May 2007 - Jun 2007
+IDM ("Business World Industry") Consulting Agency
+
+## Mar 2007 - Mar 2007
+Belovka School
+
+## Mar 2006 - Dec 2006
+Kinel-Cherkassy District Clinic
+
+## Mar 2006 - May 2006
+Kinel-Cherkassy District Cultural Center
+
+## Sep 2005 - Nov 2005
+Kinel-Cherkassy Medical College
+
+## Sep 2004 - Nov 2004
+Eldorado Regional Electronics Chain
+
+## Oct 2003 - Jun 2004
+Timashevo Sugar Plant
+
+## Sep 2002 - May 2003
+Ekran ("Screen") Federal State company, founded since USSR
+
+# Skills
 
 # Timeline
 
@@ -79,6 +137,7 @@
 * C++ for a Dean's Office Diploma Forms creating, saving and printing app (Windows GDI)
 
 # 2002
+* Started working at Ekran, presentations organizing, camera operator, media center equipment purchase and installation
 * C++ for an AutoCAD loader and parser, LPT interface with a PC Boards Films Cutter
 * Optical Velocity-Sensitive MIDI Keyboard Design
 * Research in Writing Computer Game Admiral with Vlad Lobanov
@@ -88,36 +147,66 @@
 * Research in Writing Computer Game Liticium
 * Started Povetrie Rock Band Manager: concerts, demo album recordings
 * Started PC and OS repair services (software and internet setup, LAN etc.) - more than 200 clients
+* Started working at Timashevo Sugar Plant - Internet solution design, implementation and support, Bookkeeping Staff Software Education, 14 PC LAN administration and helpdesk, documents scanning etc. 500 meters LAN design and implementation. Business Trip documents delivery.
 
 ## 2004
+* Rock Band Website povetrie.narod.ru
 * C++ for an multichannel synch marker audio recording program
 * Soldered Electronic Drum Pad and wrote driver for it
+* Recorded a Demo Album "The Wind of Interreality"
+* Eldorado Electronics Store Helpdesk, PC purchasing and installation, LAN deployment, PC repair and software setup
 
 ## 2005
 * [Glubinka Journalist Contest](https://vk.com/album-2904585_133025188) - Adobe Pagemaker Makeup, Writing and Publishing
 * Salesman in Father's Food Store "Cherkassky"
 * Food Store Banners Design
 * Friend's Verses Makeup and Publishing "Prosto Maria"
+* C++ for Students Testing Program with Win32 GDI and Printing API
+* 8 PC LAN setup and support, accounting programs setup
 
 ## 2006
+* Events Lights and Audio Setup in a Concert Hall
+* Internet Setup, PC repair
 
-
-# 2007
+## 2007
+* Support of a Democracy Candidate in District Head Elections, organized youth support team
+* Ethic Positive Music Movement promotion "Live Music"
 * C++ for skills improvement
-* Belovka School Website
+* HTML, CSS for Belovka School Website belovkaschool.narod.ru
+* English Language Teacher
 * Soldered Drums Recording Amplifier
 * Recorded a Demo Album of Capella Rock Band from Samara
+* Capella Rock Band concert
+* SEO at Consulting Agency idm-ural.ru improved search visibility, LAN support, HTML, CSS, PHP
 
-# 2008 : C++, Boost, MFC, MySQL, DCOM, HTTP, XML for a company's client-server prototype
-# 2009 : C++, Python, SVN for integration/automation/build scripts
-# 2010 : C++, WTL, Boost for Yandex.Bar IE plugin
-# 2011 : C++, MS SQL, Active Directory, Python, Qt for three different projects
-# 2012 : C++, Qt, Python, Windows Installer for Advanced IP Scanner and Radmin
-# 2013 : C++, RPC, COM, JSON, HTTP, C#, Python for Windows Printing Spooler Service monitor
-# 2014 : C++, Objective-C and Java on Android, iOS - Audio/Video capture and compression, networking
-# 2014 : C++, PostgreSQL, Python on Linux for a VoIP Billing Application support
-# 2015 : JavaScript in browsers and in Node.js for a VoIP Monitoring Solution
-# 2015 : HTML5/CSS3 for WebApp layout
-# 2015 : PostgreSQL, PLpgSQL for a VoIP Calls Records Reporting Solution
-# 2015 : Python for an Automated Integration Testing Infrastructure
-# 2016 : JavaScript, PHP, C++ for a lot of projects
+## 2008
+* C++, Boost, MFC, MySQL, DCOM, HTTP, XML for a company's client-server prototype
+
+## 2009
+* C++, Python, SVN for integration/automation/build scripts
+
+## 2010
+* C++, WTL, Boost for Yandex.Bar IE plugin
+
+## 2011
+* C++, MS SQL, Active Directory, Python, Qt for three different projects
+
+## 2012
+* C++, Qt, Python, Windows Installer for Advanced IP Scanner and Radmin
+
+## 2013
+* C++, RPC, COM, JSON, HTTP, C#, Python for Windows Printing Spooler Service monitor
+
+## 2014
+* C++, Objective-C and Java on Android, iOS - Audio/Video capture and compression, networking
+* C++, PostgreSQL, Python on Linux for a VoIP Billing Application support
+
+## 2015
+* JavaScript in browsers and in Node.js for a VoIP Monitoring Solution
+* HTML5/CSS3 for WebApp layout
+* PostgreSQL, PLpgSQL for a VoIP Calls Records Reporting Solution
+* Python for an Automated Integration Testing Infrastructure
+
+## 2016
+* JavaScript, PHP, C++ for a lot of projects
+* React, Redux, Express, Postgres
