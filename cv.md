@@ -136,13 +136,13 @@ Ekran ("Screen") Federal State company, founded since USSR
 ## 2001
 * C++ for a Dean's Office Diploma Forms creating, saving and printing app (Windows GDI)
 
-# 2002
+## 2002
 * Started working at Ekran, presentations organizing, camera operator, media center equipment purchase and installation
 * C++ for an AutoCAD loader and parser, LPT interface with a PC Boards Films Cutter
 * Optical Velocity-Sensitive MIDI Keyboard Design
 * Research in Writing Computer Game Admiral with Vlad Lobanov
 
-# 2003
+## 2003
 * C++, DirectX for Admiral Computer Board Game Prototype
 * Research in Writing Computer Game Liticium
 * Started Povetrie Rock Band Manager: concerts, demo album recordings
