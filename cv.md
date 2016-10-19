@@ -48,6 +48,9 @@ Fire Safety Consulting Agency
 ## May 2007 - Jun 2007
 IDM ("Business World Industry") Consulting Agency
 
+## May 2007 - May 2007
+Ufanet Portal
+
 ## Mar 2007 - Mar 2007
 Belovka School
 
@@ -68,6 +71,8 @@ Timashevo Sugar Plant
 
 ## Sep 2002 - May 2003
 Ekran ("Screen") Federal State company, founded since USSR
+
+
 
 # Personal Traits
 * Leadership
